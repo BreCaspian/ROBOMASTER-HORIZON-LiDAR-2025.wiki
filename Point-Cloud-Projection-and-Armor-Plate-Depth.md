@@ -241,3 +241,13 @@ PointCloud 将当前 PCL 点云重新投影至相机图像平面，以散点形�
 历史深度维护能够提高稀疏点云场景下的深度覆盖率，但也可能引入过期深度、像素误清除和动态目标残留等问题。对于快速运动的装甲板目标，应特别关注历史深度与当前图像检测结果之间的时序一致性。
 
 调试时可以结合 DepthCover 与 PointCloud 两种模式，分别检查共享深度图的有效区域和当前帧点云的投影分布，从而区分由外参标定、点云密度、并行投影或历史更新机制引起的深度异常。
+
+<p align="center">
+  <img
+    width="800"
+    height="650"
+    alt="PointCloud"
+    src="https://github.com/user-attachments/assets/2cd7a740-ca89-490e-94c7-da6875cfdc1d"
+  />
+</p>
+
